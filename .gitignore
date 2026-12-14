@@ -1,0 +1,35 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Generated local index, database, and launcher tools
+calisma/
+.araclar/
+chroma_db/
+models/
+*.sqlite3
+*.db
+*.gguf
+*.safetensors
+
+# Local documents: publish only with redistribution permission
+*.pdf
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
